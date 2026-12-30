@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Tea Table Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#home">The Tea Table</a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#reserve">Reserve</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Slow tea.<br>Fresh bakes.<br>A table for you.</h1>
+      <p>Hill-grown tea, coffee and homemade snacks, served all day.</p>
+      <a class="button" href="#reserve">Reserve a table</a>
+    </section>
+
+    <section id="menu">
+      <h2>Menu</h2>
+      <div class="menu-grid">
+        <div class="item"><span>Darjeeling First Flush</span><b>₹120</b></div>
+        <div class="item"><span>Masala Chai</span><b>₹80</b></div>
+        <div class="item"><span>Filter Coffee</span><b>₹100</b></div>
+        <div class="item"><span>Cold Coffee</span><b>₹150</b></div>
+        <div class="item"><span>Veg Momos (6 pcs)</span><b>₹130</b></div>
+        <div class="item"><span>Grilled Cheese Sandwich</span><b>₹160</b></div>
+        <div class="item"><span>Blueberry Muffin</span><b>₹90</b></div>
+        <div class="item"><span>Chocolate Brownie</span><b>₹110</b></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About us</h2>
+      <p>We are a small café that started with one idea: good tea deserves a good seat. Everything on our menu is made fresh each morning. Come for a quick cup or stay for the afternoon.</p>
+      <p><strong>Open daily, 8 AM to 9 PM.</strong> 12 Hill Cart Road, Siliguri.</p>
+    </section>
+
+    <section id="reserve">
+      <h2>Reserve a table</h2>
+      <form id="reserve-form">
+        <label>Your name <input type="text" name="name" required></label>
+        <label>Phone number <input type="tel" name="phone" required></label>
+        <label>Number of guests <input type="number" name="guests" min="1" max="12" value="2" required></label>
+        <label>Date <input type="date" name="date" required></label>
+        <label>Time <input type="time" name="time" required></label>
+        <button type="submit" class="button">Book table</button>
+        <p id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 The Tea Table Café. Made for a college project.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
